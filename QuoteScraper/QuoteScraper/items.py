@@ -2,6 +2,6 @@ import scrapy
 
 
 class QuoteItem(scrapy.Item):
-    text = scrapy.Field()
+    quote = scrapy.Field()
     author = scrapy.Field()
     tags = scrapy.Field()
